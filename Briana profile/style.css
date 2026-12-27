@@ -1,0 +1,162 @@
+/* whoa loook cool gold effect https://codingartistweb.com/2020/01/gold-text-effect-css-text-effect/ */
+
+body{
+   padding: 0;
+   margin: 0;
+   background-color: #000000;
+   font-family: 'Palatino Linotype',serif;
+}
+
+/* we're goin' up up up it's our moment */ 
+/* i'm sorry i'm a terrible commenter */ 
+/* but it's gonna be gonna be golden */
+header h1, header small, header p{
+    background-image: linear-gradient(
+        to right,
+        #462523 0,
+        #cb9b51 22%, 
+        #f6e27a 45%,
+        #f6f2c0 50%,
+        #f6e27a 55%,
+        #cb9b51 78%,
+        #462523 100%
+    );
+    color:transparent;
+    -webkit-background-clip:text;
+    background-clip:text;
+}
+
+#headline {
+    text-align: center;
+    letter-spacing: 3px;
+    font-size: 75px;
+    font-weight: 1000;
+    padding: 25px;
+    margin: 10px;
+
+    border-bottom: 2px solid #cb9b51;
+    border-image: linear-gradient(
+        to right,
+        #462523,
+        #cb9b51,
+        #f6e27a,
+        #f6f2c0,
+        #f6e27a,
+        #cb9b51,
+        #462523
+    ) 1;
+}
+
+header small {
+    display: block; /* we love small having its own rules. i learned that it aligns to side */
+    text-align: center;
+    font-size: 5px;
+    font-weight: 500;
+    margin: 1px;
+    opacity: 0.75;
+}
+
+header p {
+    text-align: center;
+    font-size: 25px;
+    font-weight: 600;
+    margin: 7.5px;
+}
+
+.profile-text {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    color: #ffffff;
+    margin: 0;
+}
+
+.quote {
+    padding: 20px;
+    margin: 25px 0;
+    font-size: 17.5px;
+    border-left: 4px solid #cb9b51;
+    background-color: #1a1a1a;
+    font-style: italic;
+
+    border-left: 5px solid transparent;
+    border-image: linear-gradient(
+        to bottom,
+        #462523,
+        #cb9b51,
+        #f6e27a,
+        #cb9b51,
+        #462523
+    ) 1;
+}
+
+.profile-image {
+    flex: 0 0 35%;
+    position: relative;
+}
+
+.profile-image img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top; 
+    border-radius: 10px;
+}
+
+article {
+    display: flex;
+    align-items: row;
+    gap: 40px;
+    width: 90%;
+    max-width: 1600px; /* aha */
+    margin: 50px auto;
+    font-size: 20px;
+}
+
+footer {
+    border-top: 2px solid #cb9b51;
+    border-image: linear-gradient(
+        to right,
+        #462523,
+        #cb9b51,
+        #f6e27a,
+        #f6f2c0,
+        #f6e27a,
+        #cb9b51,
+        #462523
+    ) 1;
+}
+
+footer p {
+    width: fit-content;
+    text-align: center;
+    font-size: 15px;
+    margin: 10px auto;
+    background-image: linear-gradient(
+        to right, 
+        #222222 0%,
+        #820000 5%,
+        #8C1515 35%,
+        #B83A4B 50%,
+        #8C1515 65%,
+        #820000 95%,
+        #222222 100%
+    );
+    color:transparent;
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip:text;
+    background-clip:text;
+}
+
+footer p a { /* inherit from footer da formatting */
+    color: inherit;
+    font-weight: 500;
+}
+
+.profile-text a {
+  color: #ffffff;
+}
